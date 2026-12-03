@@ -20,4 +20,4 @@ Estado conferido em 28/11/2026 (BRT). Este pacote reúne o recorte não taxonôm
 
 ## Decisão solicitada à REV
 
-Conferir se as evidências sustentam o aceite documental de C02–C03, Acervo, recorte cadastral dos C04–C08 e recorte funcional dos P01–P10. Manter abertos a jornada real do CNPJ com aferição de tempo, a proveniência #53 e os follow-ups da issue. Tratar exclusão definitiva sob gate R3 próprio e preservar o aceite já formalizado de PROD-8.
+Conferir se as evidências sustentam o aceite documental de C02–C03 — **com a ressalva da lacuna C02 "não expor dados pessoais nos logs", que fica fora deste aceite** —, Acervo, recorte cadastral dos C04–C08 e recorte funcional dos P01–P10. Manter abertos a jornada real do CNPJ com aferição de tempo, a proveniência #53 e os follow-ups da issue. Tratar exclusão definitiva sob gate R3 próprio e preservar o aceite já formalizado de PROD-8.
